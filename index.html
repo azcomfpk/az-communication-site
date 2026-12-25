@@ -1,736 +1,257 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AZ COMMUNICATION — Telecom Retailer &amp; Mobile Accessories</title>
-  <meta name="description" content="AZ COMMUNICATION in Fateh Pur Kamal, Pakistan. Telecom services, mobile accessories, chargers, audio, and direct WhatsApp Business ordering." />
-  <link rel="canonical" href="https://www.azcommunication.net/" />
+  <title>AZ Communication | Your One-Stop Telecommunication Solution</title>
+  <meta name="description" content="Welcome to AZ Communication — JazzCash & Easypaisa, NADRA E-Sahulat, Agent/Business/CBA Account Opening, All Network SIMs, WiFi Devices & Mobile Accessories under one roof." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              900: '#0b2239',
-              800: '#103456',
-              700: '#0f766e',
-              600: '#0d9488',
-              50: '#f0fdfa',
-            },
-          },
-        },
-      },
-    };
-  </script>
-  <!-- LocalBusiness Schema for SEO -->
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Store",
-      "name": "AZ COMMUNICATION",
-      "url": "https://www.azcommunication.net/",
-      "telephone": "+92-300-0180787",
-      "priceRange": "PKR",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Az Communications, Hamdia Bazzar",
-        "addressLocality": "Fateh Pur Kamal",
-        "postalCode": "64130",
-        "addressRegion": "Punjab",
-        "addressCountry": "PK"
-      },
-      "sameAs": [
-        "https://maps.app.goo.gl/aFHavQu8UiYvuQ2x6",
-        "https://wa.me/923000180787"
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday"],
-          "opens": "09:00",
-          "closes": "18:30"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "09:00",
-          "closes": "12:30"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "14:30",
-          "closes": "18:30"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
-          "opens": "09:00",
-          "closes": "17:00"
-        }
-      ]
-    }
-  </script>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-<body class="bg-slate-50 text-slate-900 antialiased selection:bg-teal-100 selection:text-teal-900">
-  <!-- Top Status Banner -->
-  <div class="bg-brand-900 text-slate-100 text-xs sm:text-sm">
-    <div class="max-w-6xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-2">
-        <span class="inline-block w-2 h-2 rounded-full bg-amber-400" aria-hidden="true"></span>
-        <span>Closed for rest of today &bull; Reopens tomorrow at 9:00 AM</span>
-      </div>
-      <div class="flex items-center gap-4">
-        <a href="tel:+923000180787" class="hover:text-teal-300 transition-colors">0300 0180787</a>
-        <a href="https://maps.app.goo.gl/aFHavQu8UiYvuQ2x6" target="_blank" rel="noopener noreferrer" class="underline hover:text-teal-300 transition-colors">Google Maps</a>
-      </div>
-    </div>
-  </div>
+<body>
 
-  <!-- Sticky Navigation -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-4">
-      <button type="button" data-route="home" class="text-left flex items-center gap-3 group focus:outline-none">
-        <div class="w-10 h-10 rounded-xl bg-brand-900 text-white font-extrabold flex items-center justify-center tracking-tight shadow-sm">
-          AZ
-        </div>
-        <div>
-          <span class="block text-base sm:text-lg font-extrabold tracking-tight text-brand-900 group-hover:text-brand-700 transition-colors">
-            AZ COMMUNICATION
-          </span>
-          <span class="block text-xs text-slate-500">Hamdia Bazzar, Fateh Pur Kamal</span>
-        </div>
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrapper">
+      <a href="#top" class="brand-logo" aria-label="AZ Communication Home">
+        <span class="logo-badge">AZ</span>
+        <span class="logo-text">
+          <strong>AZ Communication</strong>
+          <small>Telecom &amp; NADRA E-Sahulat</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
       </button>
 
-      <!-- Desktop Nav -->
-      <nav aria-label="Main navigation" class="hidden md:flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
-        <button type="button" data-route="home" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition-all">Home</button>
-        <button type="button" data-route="catalog" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition-all">Products &amp; Services</button>
-        <button type="button" data-route="contact" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition-all">Contact &amp; Location</button>
-      </nav>
-
-      <div class="flex items-center gap-2">
-        <a
-          href="https://wa.me/923000180787?text=Assalam-o-Alaikum%20AZ%20Communication%2C%20I%20would%20like%20to%20check%20product%20availability."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition-colors"
-        >
-          <span>WhatsApp</span>
+      <nav class="site-nav" id="siteNav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Our Shop</a>
+        <a href="#contact">Contact</a>
+        <a href="https://shop.azcommunication.net" class="btn-shop" target="_blank" rel="noopener">
+          Shop Online &nearr;
         </a>
-        <button
-          id="mobile-menu-btn"
-          type="button"
-          aria-expanded="false"
-          aria-controls="mobile-menu"
-          class="md:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50"
-        >
-          <span class="sr-only">Toggle Menu</span>
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Nav -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-1">
-      <button type="button" data-route="home" class="nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Home</button>
-      <button type="button" data-route="catalog" class="nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Products &amp; Services</button>
-      <button type="button" data-route="contact" class="nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Contact &amp; Location</button>
+      </nav>
     </div>
   </header>
 
-  <!-- Main Content -->
-  <main class="max-w-6xl mx-auto px-4 py-8 sm:py-12">
-    <!-- PAGE 1: HOME -->
-    <section id="page-home" class="page-view space-y-12" aria-label="Home">
-      <!-- Hero -->
-      <div class="rounded-3xl bg-gradient-to-br from-brand-900 via-brand-800 to-teal-800 text-white p-6 sm:p-12 shadow-lg">
-        <div class="max-w-3xl space-y-5">
-          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white/15 text-teal-100">
-            Verified Local Shop &bull; Postal Code 64130
-          </span>
-          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
-            Telecom Services &amp; Mobile Accessories You Can Trust.
-          </h1>
-          <p class="text-slate-200 text-base sm:text-lg leading-relaxed">
-            Visit <strong>AZ COMMUNICATION</strong> in Hamdia Bazzar, Fateh Pur Kamal (near Khanpur) for genuine chargers, cables, audio gear, protection, SIM/load services, and fast WhatsApp Business support.
-          </p>
-          <div class="flex flex-wrap gap-3 pt-2">
-            <a
-              href="https://wa.me/923000180787?text=Hi%20AZ%20Communication%2C%20please%20share%20today%27s%20rates%20and%20availability."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm sm:text-base transition-colors"
-            >
-              Order on WhatsApp Business
-            </a>
-            <button
-              type="button"
-              data-route="catalog"
-              class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm sm:text-base border border-white/25 transition-colors"
-            >
-              Browse Catalog
-            </button>
-            <a
-              href="https://maps.app.goo.gl/aFHavQu8UiYvuQ2x6"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="px-5 py-3 rounded-xl bg-white text-brand-900 hover:bg-slate-100 font-semibold text-sm sm:text-base transition-colors"
-            >
-              Get Directions
-            </a>
-          </div>
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="eyebrow">Hamdia Bazzar, Fateh Pur Kamal</span>
+        <h1>Welcome to <span>AZ Communication</span></h1>
+        <p class="hero-lead">
+          Your One-Stop Solution for All Telecommunication Needs! From JazzCash, Easypaisa &amp; NADRA E-Sahulat to All Network SIMs, WiFi Devices &amp; Mobile Accessories — everything is available under one roof.
+        </p>
+        <div class="hero-actions">
+          <a href="https://shop.azcommunication.net" class="btn btn-primary" target="_blank" rel="noopener">
+            Visit Online Store (shop.azcommunication.net)
+          </a>
+          <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+        <div class="hero-badges">
+          <div class="stat-pill"><strong>JazzCash &amp; Easypaisa</strong> Fast transfers</div>
+          <div class="stat-pill"><strong>NADRA E-Sahulat</strong> Official franchise</div>
+          <div class="stat-pill"><strong>All Network SIMs</strong> New &amp; replacement</div>
         </div>
       </div>
 
-      <!-- Quick Highlights -->
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div class="bg-white rounded-2xl border border-slate-200 p-6">
-          <p class="text-xs font-bold uppercase tracking-wider text-brand-700">Direct Counter &amp; Chat</p>
-          <h2 class="mt-1 text-lg font-bold">WhatsApp Business Ordering</h2>
-          <p class="mt-2 text-sm text-slate-600">Confirm stock, ask for PKR prices, and reserve pickup or local delivery in one tap.</p>
-        </div>
-        <div class="bg-white rounded-2xl border border-slate-200 p-6">
-          <p class="text-xs font-bold uppercase tracking-wider text-brand-700">Physical Presence</p>
-          <h2 class="mt-1 text-lg font-bold">Hamdia Bazzar Storefront</h2>
-          <p class="mt-2 text-sm text-slate-600">Easy to find on Google Maps in Fateh Pur Kamal with clear counter hours.</p>
-        </div>
-        <div class="bg-white rounded-2xl border border-slate-200 p-6">
-          <p class="text-xs font-bold uppercase tracking-wider text-brand-700">Everyday Essentials</p>
-          <h2 class="mt-1 text-lg font-bold">Accessories &amp; Telecom</h2>
-          <p class="mt-2 text-sm text-slate-600">Fast chargers, cases, tempered glass, earbuds, power banks, and SIM/load support.</p>
+      <div class="hero-visual">
+        <div class="image-frame">
+          <img src="images/hero-shop.jpg" alt="Modern AZ Communication telecom counter and accessories display" onerror="this.src='images/shop-front.png'" />
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Google Business Profile Photo Cards -->
-      <div class="space-y-4">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-          <div>
-            <h2 class="text-2xl font-bold tracking-tight text-brand-900">Shop Gallery &amp; Google Business Photos</h2>
-            <p class="text-sm text-slate-600">
-              Replace these placeholder images with your real storefront, display rack, and counter photos exported from your Google Business Profile.
-            </p>
+  <!-- Services Section -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Everything Under One Roof</span>
+        <h2>Our Core Services</h2>
+        <p>Visit us today and experience convenient, reliable, and efficient services for all your daily banking, telecom, and digital needs.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="card-img">
+            <img src="images/banking-services.jpg" alt="JazzCash and Easypaisa mobile banking services" onerror="this.parentElement.classList.add('img-fallback')" />
           </div>
-          <a
-            href="https://maps.app.goo.gl/aFHavQu8UiYvuQ2x6"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-sm font-semibold text-brand-700 hover:underline"
-          >
-            View photos on Google Maps &rarr;
+          <div class="card-body">
+            <h3>JazzCash &amp; Easypaisa Services</h3>
+            <p>Instant cash deposit, withdrawal, Raast &amp; bank transfers, mobile load, and utility bill payments with trusted counter support.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="card-img">
+            <img src="images/shop-front.png" alt="AZ Communication NADRA E-Sahulat Franchise" onerror="this.parentElement.classList.add('img-fallback')" />
+          </div>
+          <div class="card-body">
+            <h3>NADRA E-Sahulat Services</h3>
+            <p>Authorized NADRA E-Sahulat franchise services including biometric verification, FRC, certificates, challans, and online government forms.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="card-img">
+            <img src="images/banking-services.jpg" alt="JazzCash Agent, Business and CBA Accounts Opening" onerror="this.parentElement.classList.add('img-fallback')" />
+          </div>
+          <div class="card-body">
+            <h3>JazzCash Agent, Business &amp; CBA Accounts</h3>
+            <p>Dedicated assistance for opening JazzCash Agent, Merchant/Business, and CBA accounts with proper documentation guidance.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="card-img">
+            <img src="images/wifi-sims.jpg" alt="All Network SIMs New and Replacement" onerror="this.parentElement.classList.add('img-fallback')" />
+          </div>
+          <div class="card-body">
+            <h3>All Network SIMs (New &amp; Replacement)</h3>
+            <p>New SIM registration, lost/damaged SIM replacement, and biometric verification across all major Pakistani mobile networks.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="card-img">
+            <img src="images/wifi-sims.jpg" alt="WiFi Devices and Routers" onerror="this.parentElement.classList.add('img-fallback')" />
+          </div>
+          <div class="card-body">
+            <h3>WiFi Devices &amp; Networking</h3>
+            <p>4G WiFi devices, portable hotspots, routers, and internet setup accessories for homes, offices, and shops.</p>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="card-img">
+            <img src="images/accessories.jpg" alt="Mobile Accessories and Telecommunication Items" onerror="this.parentElement.classList.add('img-fallback')" />
+          </div>
+          <div class="card-body">
+            <h3>Mobile Accessories &amp; Telecom Items</h3>
+            <p>Chargers, data cables, earbuds, power banks, phone cases, screen protectors, and all everyday telecommunication essentials.</p>
+            <a href="https://shop.azcommunication.net" class="card-link" target="_blank" rel="noopener">Browse Online Shop &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlight / Storefront CTA Banner -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <h2>Shop Original Accessories Online</h2>
+        <p>Browse our live catalog with instant WhatsApp ordering directly on <strong>shop.azcommunication.net</strong>.</p>
+      </div>
+      <a href="https://shop.azcommunication.net" class="btn btn-light" target="_blank" rel="noopener">
+        Open shop.azcommunication.net &nearr;
+      </a>
+    </div>
+  </section>
+
+  <!-- Why Choose Us / Gallery -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Visit Our Store</span>
+        <h2>Inside AZ Communication</h2>
+        <p>Serving Fateh Pur Kamal and nearby areas with honest pricing, fast turnaround, and dependable support.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item wide reveal">
+          <img src="images/hero-shop.jpg" alt="AZ Communication modern telecom store concept" onerror="this.src='images/shop-front.png'" />
+          <figcaption>Modern Telecommunication &amp; Accessories Counter</figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="images/shop-front.png" alt="AZ Communication storefront in Hamdia Bazzar Fateh Pur Kamal" />
+          <figcaption>Our Real Storefront — Hamdia Bazzar, Fateh Pur Kamal</figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="images/accessories.jpg" alt="Quality mobile accessories display" onerror="this.src='images/shop-front.png'" />
+          <figcaption>Audio, Charging &amp; Protection Essentials</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow">Get In Touch</span>
+        <h2>Visit Us Today</h2>
+        <p>Everything is available under one roof! Stop by our counter or message us on WhatsApp for quick help.</p>
+
+        <ul class="contact-list">
+          <li><strong>Owner:</strong> Muhammad Zeeshan Mehboob</li>
+          <li><strong>Address:</strong> Hamdia Bazzar, Fateh Pur Kamal, District Rahim Yar Khan, Punjab</li>
+          <li><strong>Phone / WhatsApp:</strong> <a href="tel:+923000180787">0300-0180787</a></li>
+          <li><strong>Online Store:</strong> <a href="https://shop.azcommunication.net" target="_blank" rel="noopener">shop.azcommunication.net</a></li>
+        </ul>
+
+        <div class="hero-actions" style="margin-top: 1.5rem;">
+          <a href="https://wa.me/923000180787?text=Assalam-o-Alaikum%20AZ%20Communication%2C%20I%20would%20like%20information%20about%20your%20services." class="btn btn-primary" target="_blank" rel="noopener">
+            Chat on WhatsApp
+          </a>
+          <a href="https://shop.azcommunication.net" class="btn btn-dark" target="_blank" rel="noopener">
+            Visit Online Shop
           </a>
         </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <figure class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-            <img
-              src="https://placehold.co/800x500/0b2239/e2e8f0?text=Storefront+%26+Signboard"
-              onerror="this.src='https://placehold.co/800x500/0b2239/ffffff?text=AZ+Communication'"
-              alt="AZ COMMUNICATION storefront placeholder in Hamdia Bazzar"
-              class="w-full h-48 object-cover"
-            />
-            <figcaption class="p-4">
-              <h3 class="font-bold text-slate-900">Storefront Exterior</h3>
-              <p class="text-xs text-slate-500 mt-1">Swap with <code class="bg-slate-100 px-1 rounded">assets/storefront.jpg</code> from Google Maps.</p>
-            </figcaption>
-          </figure>
-
-          <figure class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-            <img
-              src="https://placehold.co/800x500/0f766e/f0fdfa?text=Chargers+%26+Audio+Wall"
-              onerror="this.src='https://placehold.co/800x500/0f766e/ffffff?text=Accessories'"
-              alt="Mobile accessories display rack placeholder"
-              class="w-full h-48 object-cover"
-            />
-            <figcaption class="p-4">
-              <h3 class="font-bold text-slate-900">Accessories Display</h3>
-              <p class="text-xs text-slate-500 mt-1">Swap with <code class="bg-slate-100 px-1 rounded">assets/accessories.jpg</code> showing cables &amp; earbuds.</p>
-            </figcaption>
-          </figure>
-
-          <figure class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-            <img
-              src="https://placehold.co/800x500/1e293b/f8fafc?text=Telecom+%26+Service+Counter"
-              onerror="this.src='https://placehold.co/800x500/1e293b/ffffff?text=Service+Counter'"
-              alt="Telecom and mobile service counter placeholder"
-              class="w-full h-48 object-cover"
-            />
-            <figcaption class="p-4">
-              <h3 class="font-bold text-slate-900">Service Counter</h3>
-              <p class="text-xs text-slate-500 mt-1">Swap with <code class="bg-slate-100 px-1 rounded">assets/counter.jpg</code> for SIM &amp; support desk.</p>
-            </figcaption>
-          </figure>
-        </div>
       </div>
 
-      <!-- Featured Categories Preview -->
-      <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8">
-        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
-          <div>
-            <h2 class="text-xl sm:text-2xl font-bold text-brand-900">Featured Categories</h2>
-            <p class="text-sm text-slate-600">Tap any category to filter the full catalog.</p>
-          </div>
-          <button type="button" data-route="catalog" class="text-sm font-semibold text-brand-700 hover:underline">
-            See all items &rarr;
-          </button>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-          <button type="button" data-filter="Fast Chargers & Cables" class="category-jump p-4 rounded-2xl border border-slate-200 hover:border-brand-600 hover:bg-brand-50 text-left transition-all">
-            <span class="block font-bold text-sm text-slate-900">Fast Chargers &amp; Cables</span>
-            <span class="block text-xs text-slate-500 mt-1">PD, QC &amp; braided</span>
-          </button>
-          <button type="button" data-filter="Cases & Screen Protectors" class="category-jump p-4 rounded-2xl border border-slate-200 hover:border-brand-600 hover:bg-brand-50 text-left transition-all">
-            <span class="block font-bold text-sm text-slate-900">Cases &amp; Protectors</span>
-            <span class="block text-xs text-slate-500 mt-1">Covers &amp; glass</span>
-          </button>
-          <button type="button" data-filter="Earbuds & Power Banks" class="category-jump p-4 rounded-2xl border border-slate-200 hover:border-brand-600 hover:bg-brand-50 text-left transition-all">
-            <span class="block font-bold text-sm text-slate-900">Earbuds &amp; Power Banks</span>
-            <span class="block text-xs text-slate-500 mt-1">Audio &amp; backup</span>
-          </button>
-          <button type="button" data-filter="SIM & Load/Packages" class="category-jump p-4 rounded-2xl border border-slate-200 hover:border-brand-600 hover:bg-brand-50 text-left transition-all">
-            <span class="block font-bold text-sm text-slate-900">SIM &amp; Load/Packages</span>
-            <span class="block text-xs text-slate-500 mt-1">Balance &amp; bundles</span>
-          </button>
-          <button type="button" data-filter="Mobile Counter Support" class="category-jump p-4 rounded-2xl border border-slate-200 hover:border-brand-600 hover:bg-brand-50 text-left transition-all">
-            <span class="block font-bold text-sm text-slate-900">Counter Support</span>
-            <span class="block text-xs text-slate-500 mt-1">Quick setup &amp; care</span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- PAGE 2: PRODUCTS & SERVICES -->
-    <section id="page-catalog" class="page-view hidden space-y-8" aria-label="Products and Services">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-        <div>
-          <p class="text-xs font-bold uppercase tracking-wider text-brand-700">Catalog &amp; Counter Menu</p>
-          <h1 class="text-3xl font-extrabold tracking-tight text-brand-900 mt-1">Products &amp; Services</h1>
-          <p class="text-sm sm:text-base text-slate-600 mt-1">
-            PKR prices vary by brand and model. Tap any item to open a pre-filled WhatsApp Business inquiry.
-          </p>
-        </div>
-        <div class="w-full md:w-72">
-          <label for="catalog-search" class="sr-only">Search products or services</label>
-          <input
-            id="catalog-search"
-            type="search"
-            placeholder="Search chargers, glass, SIM..."
-            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-600"
-          />
-        </div>
-      </div>
-
-      <!-- Filter Pills -->
-      <div id="filter-bar" class="flex flex-wrap gap-2" role="group" aria-label="Category filters">
-        <button type="button" data-category="All" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all">All</button>
-        <button type="button" data-category="Fast Chargers & Cables" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all">Fast Chargers &amp; Cables</button>
-        <button type="button" data-category="Cases & Screen Protectors" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all">Cases &amp; Screen Protectors</button>
-        <button type="button" data-category="Earbuds & Power Banks" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all">Earbuds &amp; Power Banks</button>
-        <button type="button" data-category="SIM & Load/Packages" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all">SIM &amp; Load/Packages</button>
-        <button type="button" data-category="Mobile Counter Support" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all">Mobile Counter Support</button>
-      </div>
-
-      <!-- Cards Grid -->
-      <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-    </section>
-
-    <!-- PAGE 3: CONTACT & LOCATION -->
-    <section id="page-contact" class="page-view hidden space-y-8" aria-label="Contact and Location">
-      <div>
-        <p class="text-xs font-bold uppercase tracking-wider text-brand-700">Visit or Message Us</p>
-        <h1 class="text-3xl font-extrabold tracking-tight text-brand-900 mt-1">Contact &amp; Location</h1>
-        <p class="text-sm sm:text-base text-slate-600 mt-1">
-          Find AZ COMMUNICATION in Fateh Pur Kamal or send a custom inquiry straight to WhatsApp Business.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- Shop Details & Actions -->
-        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 space-y-6">
-          <div>
-            <h2 class="text-lg font-bold text-brand-900">Address</h2>
-            <p id="shop-address" class="text-slate-700 mt-1">Az Communications, Hamdia Bazzar, Fateh Pur Kamal, 64130</p>
-            <div class="flex flex-wrap gap-2 mt-3">
-              <button
-                id="copy-address-btn"
-                type="button"
-                class="px-3.5 py-2 rounded-xl border border-slate-300 hover:bg-slate-50 text-sm font-semibold text-slate-800 transition-colors"
-              >
-                Copy Address
-              </button>
-              <a
-                href="https://maps.app.goo.gl/aFHavQu8UiYvuQ2x6"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="px-3.5 py-2 rounded-xl bg-brand-900 hover:bg-brand-800 text-white text-sm font-semibold transition-colors"
-              >
-                Open Google Maps
-              </a>
-            </div>
-            <p id="copy-feedback" class="text-xs font-medium text-emerald-700 mt-2 min-h-[1rem]" role="status" aria-live="polite"></p>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <a
-              href="tel:+923000180787"
-              class="p-4 rounded-2xl border border-slate-200 hover:border-brand-700 transition-colors"
-            >
-              <span class="block text-xs font-semibold uppercase text-slate-500">Click to Call</span>
-              <span class="block text-base font-bold text-brand-900 mt-1">0300 0180787</span>
-            </a>
-            <a
-              href="https://wa.me/923000180787?text=Assalam-o-Alaikum%20AZ%20Communication%2C%20I%20need%20assistance."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="p-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white transition-colors"
-            >
-              <span class="block text-xs font-semibold uppercase text-emerald-100">WhatsApp Business</span>
-              <span class="block text-base font-bold mt-1">Chat Now &rarr;</span>
-            </a>
-          </div>
-
-          <!-- Hours Table -->
-          <div>
-            <h2 class="text-lg font-bold text-brand-900 mb-3">Opening Hours</h2>
-            <div class="overflow-hidden rounded-2xl border border-slate-200">
-              <table class="w-full text-sm text-left">
-                <tbody class="divide-y divide-slate-200">
-                  <tr class="bg-slate-50/60">
-                    <th scope="row" class="py-2.5 px-4 font-semibold text-slate-800">Mon &ndash; Thu &amp; Sat</th>
-                    <td class="py-2.5 px-4 text-slate-600 text-right">9:00 AM &ndash; 6:30 PM</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="py-2.5 px-4 font-semibold text-slate-800">Friday</th>
-                    <td class="py-2.5 px-4 text-slate-600 text-right">9:00 AM &ndash; 12:30 PM &amp; 2:30 PM &ndash; 6:30 PM</td>
-                  </tr>
-                  <tr class="bg-slate-50/60">
-                    <th scope="row" class="py-2.5 px-4 font-semibold text-slate-800">Sunday</th>
-                    <td class="py-2.5 px-4 text-slate-600 text-right">9:00 AM &ndash; 5:00 PM</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-xl px-3.5 py-2 mt-3">
-              Currently closed for rest of today. Messages sent on WhatsApp will be answered when the counter reopens.
-            </p>
-          </div>
-        </div>
-
-        <!-- Inquiry Builder & Map Card -->
-        <div class="space-y-6">
-          <form id="whatsapp-inquiry-form" class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 space-y-4">
-            <h2 class="text-lg font-bold text-brand-900">Quick WhatsApp Inquiry Builder</h2>
-            <div>
-              <label for="inq-name" class="block text-sm font-medium text-slate-700 mb-1">Your Name</label>
-              <input id="inq-name" type="text" required placeholder="e.g., Bilal Ahmed" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600" />
-            </div>
-            <div>
-              <label for="inq-topic" class="block text-sm font-medium text-slate-700 mb-1">Category</label>
-              <select id="inq-topic" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-600">
-                <option value="Fast Chargers & Cables">Fast Chargers &amp; Cables</option>
-                <option value="Cases & Screen Protectors">Cases &amp; Screen Protectors</option>
-                <option value="Earbuds & Power Banks">Earbuds &amp; Power Banks</option>
-                <option value="SIM & Load/Packages">SIM &amp; Load/Packages</option>
-                <option value="Mobile Counter Support">Mobile Counter Support</option>
-              </select>
-            </div>
-            <div>
-              <label for="inq-message" class="block text-sm font-medium text-slate-700 mb-1">Model / Details</label>
-              <textarea id="inq-message" rows="3" required placeholder="e.g., 33W Type-C charger or Samsung A-series cover availability" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600"></textarea>
-            </div>
-            <button
-              type="submit"
-              class="w-full py-3 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-colors"
-            >
-              Open WhatsApp with Inquiry
-            </button>
-          </form>
-
-          <div class="bg-white rounded-3xl border border-slate-200 overflow-hidden">
-            <div class="p-4 border-b border-slate-200 flex items-center justify-between">
-              <span class="text-sm font-bold text-brand-900">Fateh Pur Kamal Map Preview</span>
-              <a href="https://maps.app.goo.gl/aFHavQu8UiYvuQ2x6" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-700 hover:underline">
-                Full Map &rarr;
-              </a>
-            </div>
-            <iframe
-              title="AZ COMMUNICATION location map in Fateh Pur Kamal"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=70.58%2C28.58%2C70.72%2C28.70&amp;layer=mapnik"
-              class="w-full h-60 border-0"
-              loading="lazy"
-            ></iframe>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+      <form class="contact-form reveal" id="inquiryForm">
+        <h3>Quick Service Inquiry</h3>
+        <label>
+          Your Name
+          <input type="text" id="custName" placeholder="e.g. Ali Raza" required />
+        </label>
+        <label>
+          Service Needed
+          <select id="serviceSelect">
+            <option value="JazzCash & Easypaisa Services">JazzCash &amp; Easypaisa Services</option>
+            <option value="NADRA E-Sahulat Services">NADRA E-Sahulat Services</option>
+            <option value="JazzCash Agent / Business / CBA Account">JazzCash Agent / Business / CBA Account</option>
+            <option value="All Network SIMs (New & Replacement)">All Network SIMs (New &amp; Replacement)</option>
+            <option value="WiFi Devices">WiFi Devices</option>
+            <option value="Mobile Accessories">Mobile Accessories</option>
+          </select>
+        </label>
+        <label>
+          Message
+          <textarea id="custMsg" rows="4" placeholder="How can we help you today?" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary full-width">Send via WhatsApp</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
 
   <!-- Footer -->
-  <footer class="bg-brand-900 text-slate-300 mt-16">
-    <div class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm">
-      <div>
-        <p class="text-white font-bold text-base">AZ COMMUNICATION</p>
-        <p class="mt-2 text-slate-400">Az Communications, Hamdia Bazzar, Fateh Pur Kamal, 64130</p>
-        <p class="mt-1 text-slate-400">Domain: azcommunication.net</p>
-      </div>
-      <div>
-        <p class="text-white font-bold text-base">Pages</p>
-        <div class="mt-2 flex flex-col items-start gap-1.5">
-          <button type="button" data-route="home" class="hover:text-white transition-colors">Home</button>
-          <button type="button" data-route="catalog" class="hover:text-white transition-colors">Products &amp; Services</button>
-          <button type="button" data-route="contact" class="hover:text-white transition-colors">Contact &amp; Location</button>
-        </div>
-      </div>
-      <div>
-        <p class="text-white font-bold text-base">Direct Contact</p>
-        <p class="mt-2"><a href="tel:+923000180787" class="hover:text-white">0300 0180787</a></p>
-        <p class="mt-1"><a href="https://wa.me/923000180787" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">WhatsApp Business</a></p>
-        <p class="mt-1"><a href="https://maps.app.goo.gl/aFHavQu8UiYvuQ2x6" target="_blank" rel="noopener noreferrer" class="hover:text-white">Google Maps Listing</a></p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> <strong>AZ Communication</strong> — Hamdia Bazzar, Fateh Pur Kamal. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="https://shop.azcommunication.net" target="_blank" rel="noopener">shop.azcommunication.net</a>
       </div>
     </div>
   </footer>
 
-  <script>
-    // Catalog items for AZ COMMUNICATION
-    const CATALOG_ITEMS = [
-      {
-        id: 'pd-chargers',
-        category: 'Fast Chargers & Cables',
-        name: 'PD & QC Fast Wall Chargers',
-        priceNote: 'Ask on WhatsApp',
-        summary: '20W to 67W+ adapters and braided Type-C / Lightning cables for daily charging.'
-      },
-      {
-        id: 'car-cables',
-        category: 'Fast Chargers & Cables',
-        name: 'Data & Car Charging Kits',
-        priceNote: 'Ask on WhatsApp',
-        summary: 'Heavy-duty cables and multi-port car adapters tested for stable output.'
-      },
-      {
-        id: 'shockproof-cases',
-        category: 'Cases & Screen Protectors',
-        name: 'Soft Silicone & Armor Cases',
-        priceNote: 'Ask on WhatsApp',
-        summary: 'Grip-friendly back covers and camera-ring protection for popular Android & iPhone models.'
-      },
-      {
-        id: 'tempered-glass',
-        category: 'Cases & Screen Protectors',
-        name: 'Tempered Glass & Privacy Film',
-        priceNote: 'Counter Fitting',
-        summary: 'Clear, matte, and privacy screen protectors applied cleanly at the shop.'
-      },
-      {
-        id: 'wireless-earbuds',
-        category: 'Earbuds & Power Banks',
-        name: 'Wireless Earbuds & Handsfree',
-        priceNote: 'Ask on WhatsApp',
-        summary: 'Everyday TWS earbuds, neckbands, and wired handsfree for calls and media.'
-      },
-      {
-        id: 'power-banks',
-        category: 'Earbuds & Power Banks',
-        name: '10,000mAh & 20,000mAh Power Banks',
-        priceNote: 'Ask on WhatsApp',
-        summary: 'Portable backup batteries for travel, load-shedding, and long shifts.'
-      },
-      {
-        id: 'sim-load',
-        category: 'SIM & Load/Packages',
-        name: 'Mobile Load, Bundles & SIM Help',
-        priceNote: 'Counter Service',
-        summary: 'Prepaid balance, weekly/monthly call & data packages, and network guidance.'
-      },
-      {
-        id: 'counter-support',
-        category: 'Mobile Counter Support',
-        name: 'Phone Setup & Accessory Check',
-        priceNote: 'In-Store',
-        summary: 'Port cleaning, cable/charger testing, and basic account or device assistance.'
-      }
-    ];
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/923000180787" class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    WhatsApp
+  </a>
 
-    const WHATSAPP_NUMBER = '923000180787';
-    let activeRoute = 'home';
-    let activeCategory = 'All';
-    let searchQuery = '';
-
-    function buildWhatsAppUrl(text) {
-      return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
-    }
-
-    function setRoute(route) {
-      activeRoute = route;
-      const validRoutes = ['home', 'catalog', 'contact'];
-      if (!validRoutes.includes(activeRoute)) activeRoute = 'home';
-
-      document.querySelectorAll('.page-view').forEach((section) => {
-        section.classList.toggle('hidden', section.id !== 'page-' + activeRoute);
-      });
-
-      document.querySelectorAll('.nav-btn').forEach((btn) => {
-        const isCurrent = btn.dataset.route === activeRoute;
-        btn.classList.toggle('bg-brand-900', isCurrent);
-        btn.classList.toggle('text-white', isCurrent);
-        btn.classList.toggle('text-slate-700', !isCurrent);
-        btn.classList.toggle('hover:bg-white', !isCurrent);
-      });
-
-      const mobileMenu = document.getElementById('mobile-menu');
-      const mobileBtn = document.getElementById('mobile-menu-btn');
-      if (mobileMenu && mobileBtn) {
-        mobileMenu.classList.add('hidden');
-        mobileBtn.setAttribute('aria-expanded', 'false');
-      }
-
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function renderFilters() {
-      document.querySelectorAll('.filter-btn').forEach((btn) => {
-        const selected = btn.dataset.category === activeCategory;
-        btn.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all ' + (
-          selected
-            ? 'bg-brand-900 text-white border-brand-900'
-            : 'bg-white text-slate-700 border-slate-300 hover:border-brand-700'
-        );
-      });
-    }
-
-    function renderCatalog() {
-      renderFilters();
-      const grid = document.getElementById('catalog-grid');
-      if (!grid) return;
-
-      const q = searchQuery.trim().toLowerCase();
-      const filtered = CATALOG_ITEMS.filter((item) => {
-        const matchesCat = activeCategory === 'All' || item.category === activeCategory;
-        const matchesText = !q ||
-          item.name.toLowerCase().includes(q) ||
-          item.category.toLowerCase().includes(q) ||
-          item.summary.toLowerCase().includes(q);
-        return matchesCat && matchesText;
-      });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '<div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center text-slate-600">No matching products or services found. Try clearing your search.</div>';
-        return;
-      }
-
-      grid.innerHTML = filtered.map((item) => {
-        const inquiryText = 'Assalam-o-Alaikum AZ Communication, inquiry about "' + item.name + '" (' + item.category + ').';
-        const url = buildWhatsAppUrl(inquiryText);
-        return `
-          <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-sm">
-            <div>
-              <div class="flex items-center justify-between gap-2">
-                <span class="text-xs font-bold uppercase tracking-wider text-brand-700">${item.category}</span>
-                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">${item.priceNote}</span>
-              </div>
-              <h2 class="text-lg font-bold text-slate-900 mt-3">${item.name}</h2>
-              <p class="text-sm text-slate-600 mt-2 leading-relaxed">${item.summary}</p>
-            </div>
-            <a
-              href="${url}"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="mt-5 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition-colors"
-            >
-              Inquire on WhatsApp
-            </a>
-          </article>
-        `;
-      }).join('');
-    }
-
-    // Route buttons
-    document.querySelectorAll('[data-route]').forEach((el) => {
-      el.addEventListener('click', () => setRoute(el.dataset.route));
-    });
-
-    // Category jump buttons from Home
-    document.querySelectorAll('.category-jump').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        activeCategory = btn.dataset.filter;
-        setRoute('catalog');
-        renderCatalog();
-      });
-    });
-
-    // Filter buttons
-    document.querySelectorAll('.filter-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        activeCategory = btn.dataset.category;
-        renderCatalog();
-      });
-    });
-
-    // Search input
-    const searchInput = document.getElementById('catalog-search');
-    if (searchInput) {
-      searchInput.addEventListener('input', (e) => {
-        searchQuery = e.target.value;
-        renderCatalog();
-      });
-    }
-
-    // Mobile menu toggle
-    const mobileBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    if (mobileBtn && mobileMenu) {
-      mobileBtn.addEventListener('click', () => {
-        const isHidden = mobileMenu.classList.toggle('hidden');
-        mobileBtn.setAttribute('aria-expanded', String(!isHidden));
-      });
-    }
-
-    // Copy address button
-    const copyBtn = document.getElementById('copy-address-btn');
-    const copyFeedback = document.getElementById('copy-feedback');
-    if (copyBtn && copyFeedback) {
-      copyBtn.addEventListener('click', () => {
-        const addressText = 'Az Communications, Hamdia Bazzar, Fateh Pur Kamal, 64130';
-        const tempInput = document.createElement('textarea');
-        tempInput.value = addressText;
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        try {
-          document.execCommand('copy');
-          copyFeedback.textContent = 'Address copied to clipboard.';
-        } catch (err) {
-          copyFeedback.textContent = 'Select and copy: ' + addressText;
-        }
-        document.body.removeChild(tempInput);
-      });
-    }
-
-    // WhatsApp inquiry builder
-    const inquiryForm = document.getElementById('whatsapp-inquiry-form');
-    if (inquiryForm) {
-      inquiryForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('inq-name').value.trim();
-        const topic = document.getElementById('inq-topic').value;
-        const details = document.getElementById('inq-message').value.trim();
-        const msg = `Assalam-o-Alaikum AZ Communication,\nName: ${name}\nCategory: ${topic}\nDetails: ${details}`;
-        window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
-      });
-    }
-
-    // Initial render
-    setRoute('home');
-    renderCatalog();
-  </script>
+  <script src="js/main.js"></script>
 </body>
 </html>
